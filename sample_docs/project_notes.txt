@@ -1,0 +1,6 @@
+DocuMind project notes. DocuMind is a retrieval augmented generation assistant built with
+Python. Documents are split into chunks, converted into embeddings, and stored in a
+vector store. When a user asks a question, the most similar chunks are retrieved and
+used as context for the answer. If no LLM API key is available, DocuMind answers
+extractively by selecting the sentences that best match the question and citing sources.
+The project budget approved was Rs. 25,000 for cloud testing in March 2026.

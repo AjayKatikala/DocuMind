@@ -1,0 +1,2 @@
+# No required dependencies: runs on the Python standard library alone.
+# Optional LLM/LangChain integration: see requirements-optional.txt
